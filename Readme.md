@@ -20,7 +20,7 @@ It is designed for learning, portfolio showcase, and frontend skill demonstratio
 
 ## 🚀 Live Demo
 
-👉 comming soon link will appear in 3030
+👉 coming soon link will appear in 3030
 because in this year i will comeback....
 
 ---
